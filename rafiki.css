@@ -1,0 +1,938 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #183b56;
+    background: #ffffff;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+section {
+    scroll-margin-top: 80px;
+}
+
+
+
+
+header {
+    height: 75px;
+    padding: 0 8%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: #ffffff;
+
+    border-bottom: 1px solid #e5edf0;
+
+    position: sticky;
+    top: 0;
+
+    z-index: 1000;
+}
+
+
+
+
+.logo {
+    display: flex;
+    align-items: center;
+
+    font-size: 24px;
+    font-weight: bold;
+
+    color: #123b56;
+}
+
+.logo span {
+    color: #0b9b8a;
+
+    font-size: 35px;
+
+    margin-right: 6px;
+}
+
+
+
+
+nav {
+    display: flex;
+    align-items: center;
+
+    gap: 28px;
+}
+
+nav a {
+    color: #365466;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #0b9b8a;
+}
+
+
+
+
+.hero {
+
+    min-height: 580px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 80px 8%;
+
+    background:
+
+        linear-gradient(
+            90deg,
+            rgba(5, 45, 65, 0.96),
+            rgba(5, 45, 65, 0.78),
+            rgba(5, 45, 65, 0.25)
+        ),
+
+        url("https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1600&q=80");
+
+    background-size: cover;
+    background-position: center;
+}
+
+
+.hero-content {
+    max-width: 680px;
+
+    color: white;
+}
+
+
+
+
+.welcome {
+    color: #65dfca;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 18px;
+}
+
+
+
+
+.hero h1 {
+
+    font-size: 58px;
+
+    line-height: 1.08;
+
+    margin-bottom: 25px;
+}
+
+
+/* HERO DESCRIPTION */
+
+.hero-content > p:not(.welcome) {
+
+    max-width: 580px;
+
+    font-size: 18px;
+
+    color: #e5f2f4;
+
+    margin-bottom: 32px;
+}
+
+
+/* BUTTONS */
+
+.buttons {
+
+    display: flex;
+
+    gap: 15px;
+}
+
+
+.btn {
+
+    display: inline-block;
+
+    padding: 13px 25px;
+
+    border-radius: 6px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+
+/* PRIMARY BUTTON */
+
+.primary {
+
+    background: #0b9b8a;
+
+    color: white;
+}
+
+.primary:hover {
+
+    background: #087d70;
+
+    transform: translateY(-2px);
+}
+
+
+/* SECONDARY BUTTON */
+
+.secondary {
+
+    border: 2px solid white;
+
+    color: white;
+}
+
+.secondary:hover {
+
+    background: white;
+
+    color: #123b56;
+}
+
+
+/* ================= ABOUT ================= */
+
+.about {
+
+    padding: 85px 8%;
+
+    display: grid;
+
+    grid-template-columns: 1.5fr 1fr;
+
+    gap: 60px;
+
+    align-items: center;
+}
+
+
+.small-title {
+
+    color: #0b9b8a;
+
+    font-size: 13px;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 12px;
+}
+
+
+.about h2,
+.services h2,
+.insurance h2,
+.contact h2 {
+
+    color: #123b56;
+
+    font-size: 38px;
+
+    line-height: 1.2;
+
+    margin-bottom: 20px;
+}
+
+
+.about-text p:not(.small-title) {
+
+    color: #657985;
+
+    font-size: 17px;
+
+    margin-bottom: 15px;
+
+    max-width: 680px;
+}
+
+
+/* LOCATION CARD */
+
+.location-card {
+
+    padding: 40px;
+
+    background: #eef9f7;
+
+    border-left: 5px solid #0b9b8a;
+
+    border-radius: 10px;
+
+    box-shadow: 0 8px 25px rgba(20, 60, 80, 0.06);
+}
+
+
+.location-icon {
+
+    font-size: 35px;
+
+    margin-bottom: 10px;
+}
+
+
+.location-card h3 {
+
+    font-size: 23px;
+
+    color: #123b56;
+
+    margin-bottom: 10px;
+}
+
+
+.location-card p {
+
+    color: #617783;
+
+    font-size: 16px;
+}
+
+
+/* ================= SERVICES ================= */
+
+.services {
+
+    padding: 85px 8%;
+
+    background: #f7fafb;
+
+    text-align: center;
+}
+
+
+.services .small-title {
+
+    margin-bottom: 10px;
+}
+
+
+.section-intro {
+
+    color: #667b87;
+
+    margin-bottom: 45px;
+
+    font-size: 17px;
+}
+
+
+/* SERVICE GRID */
+
+.service-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 22px;
+}
+
+
+/* SERVICE CARD */
+
+.service-card {
+
+    background: white;
+
+    padding: 38px 22px;
+
+    border-radius: 10px;
+
+    box-shadow:
+        0 6px 25px rgba(20, 60, 80, 0.07);
+
+    transition: 0.3s;
+}
+
+
+.service-card:hover {
+
+    transform: translateY(-7px);
+
+    box-shadow:
+        0 12px 30px rgba(20, 60, 80, 0.12);
+}
+
+
+.icon {
+
+    font-size: 42px;
+
+    margin-bottom: 17px;
+}
+
+
+.service-card h3 {
+
+    color: #123b56;
+
+    font-size: 19px;
+
+    margin-bottom: 10px;
+}
+
+
+.service-card p {
+
+    color: #71838d;
+
+    font-size: 15px;
+}
+
+
+/* ================= INSURANCE ================= */
+
+.insurance {
+
+    padding: 85px 8%;
+
+    background: #083c56;
+
+    color: white;
+}
+
+
+.insurance-content {
+
+    max-width: 850px;
+
+    margin: auto;
+
+    text-align: center;
+}
+
+
+.light {
+
+    color: #65dfca;
+}
+
+
+.insurance h2 {
+
+    color: white;
+
+    margin-bottom: 18px;
+}
+
+
+.insurance-content > p {
+
+    color: #d7e9ed;
+
+    font-size: 17px;
+}
+
+
+/* INSURANCE BOX */
+
+.insurance-box {
+
+    margin-top: 35px;
+
+    padding: 28px;
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 20px;
+
+    text-align: left;
+
+    background: rgba(255, 255, 255, 0.09);
+
+    border: 1px solid rgba(255, 255, 255, 0.18);
+
+    border-radius: 10px;
+}
+
+
+.check {
+
+    width: 42px;
+    height: 42px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #0b9b8a;
+
+    color: white;
+
+    font-size: 23px;
+
+    font-weight: bold;
+}
+
+
+.insurance-box h3 {
+
+    color: #65dfca;
+
+    margin-bottom: 7px;
+
+    font-size: 20px;
+}
+
+
+.insurance-box p {
+
+    color: #d7e9ed;
+
+    font-size: 15px;
+}
+
+
+/* ================= CONTACT ================= */
+
+.contact {
+
+    padding: 85px 8%;
+
+    text-align: center;
+}
+
+
+.contact > .small-title {
+
+    margin-bottom: 10px;
+}
+
+
+.contact h2 {
+
+    margin-bottom: 45px;
+}
+
+
+/* CONTACT GRID */
+
+.contact-grid {
+
+    max-width: 1050px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+
+/* CONTACT CARD */
+
+.contact-card {
+
+    padding: 35px 25px;
+
+    background: #f5f9fa;
+
+    border-radius: 10px;
+
+    transition: 0.3s;
+}
+
+
+.contact-card:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 8px 25px rgba(20, 60, 80, 0.08);
+}
+
+
+.contact-icon {
+
+    font-size: 35px;
+
+    margin-bottom: 12px;
+}
+
+
+.contact-card h3 {
+
+    color: #123b56;
+
+    font-size: 20px;
+
+    margin-bottom: 10px;
+}
+
+
+.contact-card p {
+
+    color: #667983;
+
+    font-size: 15px;
+
+    margin-bottom: 8px;
+}
+
+
+.doctor-name {
+
+    color: #123b56 !important;
+
+    font-size: 18px !important;
+
+    font-weight: bold;
+}
+
+
+/* PHONE */
+
+.phone {
+
+    display: inline-block;
+
+    color: #0b9b8a;
+
+    font-size: 20px;
+
+    font-weight: bold;
+
+    margin-top: 8px;
+
+    transition: 0.3s;
+}
+
+
+.phone:hover {
+
+    color: #087d70;
+
+    text-decoration: underline;
+}
+
+
+/* CALL BUTTON */
+
+.call-button {
+
+    margin-top: 40px;
+}
+
+
+/* ================= FOOTER ================= */
+
+footer {
+
+    padding: 40px 8%;
+
+    background: #092f42;
+
+    color: #b9d0d8;
+
+    text-align: center;
+}
+
+
+.footer-logo {
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+
+    font-size: 25px;
+
+    font-weight: bold;
+
+    margin-bottom: 12px;
+}
+
+
+.footer-logo span {
+
+    color: #65dfca;
+
+    font-size: 35px;
+
+    margin-right: 6px;
+}
+
+
+footer p {
+
+    font-size: 14px;
+
+    margin: 5px 0;
+}
+
+
+.footer-line {
+
+    width: 80px;
+
+    height: 2px;
+
+    background: #0b9b8a;
+
+    margin: 20px auto;
+}
+
+
+.copyright {
+
+    color: #829da7;
+
+    font-size: 13px;
+}
+
+
+/* ================= TABLET ================= */
+
+@media (max-width: 900px) {
+
+    header {
+
+        padding: 15px 5%;
+
+        height: auto;
+
+        flex-direction: column;
+
+        gap: 12px;
+    }
+
+
+    nav {
+
+        gap: 18px;
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+    }
+
+
+    .hero {
+
+        padding: 70px 6%;
+    }
+
+
+    .hero h1 {
+
+        font-size: 48px;
+    }
+
+
+    .about {
+
+        padding: 70px 6%;
+
+        grid-template-columns: 1fr;
+    }
+
+
+    .services {
+
+        padding: 70px 6%;
+    }
+
+
+    .service-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+
+    .insurance {
+
+        padding: 70px 6%;
+    }
+
+
+    .contact {
+
+        padding: 70px 6%;
+    }
+
+
+    .contact-grid {
+
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+
+
+
+
+@media (max-width: 600px) {
+
+    header {
+
+        padding: 12px 5%;
+    }
+
+
+    .logo {
+
+        font-size: 21px;
+    }
+
+
+    nav {
+
+        gap: 12px;
+    }
+
+
+    nav a {
+
+        font-size: 13px;
+    }
+
+
+    .hero {
+
+        min-height: 520px;
+
+        padding: 60px 6%;
+
+        background-position: center;
+    }
+
+
+    .hero h1 {
+
+        font-size: 38px;
+    }
+
+
+    .hero-content > p:not(.welcome) {
+
+        font-size: 16px;
+    }
+
+
+    .buttons {
+
+        flex-direction: column;
+
+        width: 100%;
+    }
+
+
+    .btn {
+
+        text-align: center;
+
+        width: 100%;
+    }
+
+
+    .about {
+
+        padding: 60px 6%;
+    }
+
+
+    .about h2,
+    .services h2,
+    .insurance h2,
+    .contact h2 {
+
+        font-size: 30px;
+    }
+
+
+    .location-card {
+
+        padding: 30px;
+    }
+
+
+    .services {
+
+        padding: 60px 6%;
+    }
+
+
+    .service-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+
+    .insurance {
+
+        padding: 60px 6%;
+    }
+
+
+    .insurance-box {
+
+        flex-direction: column;
+
+        text-align: center;
+
+        align-items: center;
+    }
+
+
+    .contact {
+
+        padding: 60px 6%;
+    }
+
+
+    .contact-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+
+    footer {
+
+        padding: 35px 6%;
+    }
+
+}
